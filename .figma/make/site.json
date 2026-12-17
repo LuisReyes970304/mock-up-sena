@@ -1,0 +1,10 @@
+{
+  "description": "Administra solicitudes de medicamentos entre clínicas y bodegas, con control de inventario, usuarios y estados para equipos de salud y administradores.",
+  "robots": {
+    "index": false
+  },
+  "accessibility": {
+    "addBypassLinks": false,
+    "ignoreReducedMotion": false
+  }
+}
